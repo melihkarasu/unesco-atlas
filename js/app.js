@@ -9,6 +9,16 @@ if (typeof window.saveAppUserData !== 'function') window.saveAppUserData = async
 };
 
 let unescoMap = null;
+// XSS Prevention: HTML escape utility
+function escapeHtml(str) {
+    return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
         let allSites = [];
         let markers = [];
 
@@ -65,7 +75,7 @@ let unescoMap = null;
           }
 
           grid.innerHTML = list.map(s => `
-            <div onclick="focusSite(${s.lat}, ${s.lon})" class="rounded-xl bg-white border border-mistral-hairline hover:border-mistral-orange/40 hover:shadow-md transition duration-200 overflow-hidden flex flex-col justify-between group cursor-pointer">
+            <div data-vibe-onclick="focusSite|t:s.lat|t:s.lon" class="rounded-xl bg-white border border-mistral-hairline hover:border-mistral-orange/40 hover:shadow-md transition duration-200 overflow-hidden flex flex-col justify-between group cursor-pointer">
               <div>
                 <div class="relative overflow-hidden aspect-video bg-mistral-cream">
                   <img src="${s.image}" alt="${s.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
@@ -132,3 +142,4 @@ let unescoMap = null;
           initMap();
           loadSites();
         });
+window.focusSite = focusSite;
