@@ -3,6 +3,7 @@
 Dünya mirası listesindeki alanları etkileşimli harita ile keşfedin.
 
 ## ✨ Özellikler
+- **Canlı Demo:** https://melihkarasu.github.io/unesco-atlas/
 - Tamamen istemci taraflı, sunucusuz çalışma.
 - LocalStorage ile veri saklama.
 - Mistral AI tasarım diliyle optimize edilmiş arayüz.
@@ -17,7 +18,7 @@ Dünya mirası listesindeki alanları etkileşimli harita ile keşfedin.
 - **Styling:** Tailwind CSS
 - **Design System:** Mistral AI Design System
 - **Storage:** Browser LocalStorage API
-- **API Source:** UNESCO Dünya Mirası Listesi — https://whc.unesco.org/en/list/ (12 seçkin alanın verileri uygulamaya gömülüdür, canlı API çağrısı yapılmaz) • Harita: Leaflet + OpenStreetMap • Görseller: Unsplash
+- **API Source:** Gömülü UNESCO Dünya Mirası kataloğu (12 seçkin alan) + Leaflet / OpenStreetMap
 
 ## 🏆 Krediler & Açık Kaynak Teşekkürleri
 - **[OpenClaw](https://github.com/openclaw/openclaw):** Proje mimarisi ve otonom deployment.
@@ -25,7 +26,7 @@ Dünya mirası listesindeki alanları etkileşimli harita ile keşfedin.
 - **[VoltAgent / awesome-design-md](https://github.com/VoltAgent/awesome-design-md):** Mistral AI Tasarım Sistemi.
 
 ## 📜 Lisans
-MIT Lisansı altında açık kaynak olarak paylaşılmıştır.
+[MIT Lisansı](LICENSE) altında açık kaynak olarak paylaşılmıştır.
 
 ---
 Daha fazla açık kaynak mikro uygulama için [GitHub profilimi](https://github.com/melihkarasu) ziyaret edebilirsiniz.
@@ -36,7 +37,3 @@ Daha fazla açık kaynak mikro uygulama için [GitHub profilimi](https://github.
 ## 🧩 Proje Hakkında
 
 Bu uygulama, [VibeCodedApps](https://github.com/melihkarasu/VibeCodedApps) mikro uygulama koleksiyonunun bir parçası olarak üretilmiş açık kaynak standalone sürümdür.
-
-## Lisans
-
-Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak paylaşılmıştır.
